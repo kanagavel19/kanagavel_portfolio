@@ -19,11 +19,13 @@ Multi-page personal portfolio upgraded for Advanced CSS3 & Responsive Architectu
 ## Run locally
 Open `index.html` in a browser, or use VS Code Live Server.
 
-## Customize before publishing
+## Deploy with GitHub Pages
+The GitHub Actions workflow deploys the site when changes are pushed to `main`. In the repository settings, open **Pages** and set the build and deployment source to **GitHub Actions**. The first deployment runs after that setting is enabled.
+
+## Customize
 1. Replace sample project descriptions with your real projects.
 2. Add your real email address and professional links on the Contact page.
-3. Replace `YOUR-GITHUB-USERNAME` in all canonical URLs with your GitHub username.
-4. Add project screenshots and links if available.
+3. Add project screenshots and links if available.
 
 ## Contact form
 The form currently performs browser-side validation only. It does not send or store messages. Connect it to a secure backend or form service before using it for real enquiries.
